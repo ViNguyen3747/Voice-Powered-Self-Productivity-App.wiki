@@ -6,7 +6,7 @@ A software that allows users to set goals and track the amount of time they spen
 * A user shall be able to input data or about their preferred activities using voice command or typing.
 * A user shall be able to update his/her information already stored by the app.
 * A user shall be able to delete information stored by the app.
-* The app will track the time spent on activities and show how time is distributed among user's activities and hobbies.
+* The app will track the time spent on activities and show how it is distributed among user's activities and hobbies.
 ***
 # UML Use Case Diagram
 
