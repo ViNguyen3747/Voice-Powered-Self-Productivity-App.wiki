@@ -1,4 +1,4 @@
-#Self Productivity App(MERN stack)
+# Self Productivity App(MERN stack)
 # Team Members
 * Thi Kieu Vi Nguyen
 * Phuoc Bao Long Le
