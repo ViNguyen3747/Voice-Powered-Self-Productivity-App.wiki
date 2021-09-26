@@ -3,7 +3,7 @@ A software that allows users to set goals and track the amount of time they spen
 
 ***
 # Feature List
-
+* A user shall be able to input data or about their preferred activities using voice command or typing.
 ***
 # UML Use Case Diagram
 
