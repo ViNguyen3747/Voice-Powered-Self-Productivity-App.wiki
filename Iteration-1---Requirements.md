@@ -17,7 +17,7 @@ A software that allows users to set goals and track the amount of time they spen
 
 ***
 # UI Sketches
-![draft](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/draft.jpg)
+
 ***
 # Key use-cases
 * Users will log in to their account using Google Login and JWT (JSON web token)Token-Based Authentication.
@@ -25,7 +25,6 @@ A software that allows users to set goals and track the amount of time they spen
 * Users can set timer for each of their tasks that they input, so this app will notify users when they need to stop their current activity and start a new one.
 ***
 # Architecture
-![](file:///C:/Users/Long%20Le/OneDrive/M%C3%A1y%20t%C3%ADnh/pic1.png)
 
 ***
 ### Server
