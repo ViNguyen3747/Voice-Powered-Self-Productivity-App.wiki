@@ -17,7 +17,7 @@ A software that allows users to set goals and track the amount of time they spen
 
 ***
 # UI Sketches
-![draft](images/draft.jpg)
+[images/draft.jpg](draft)
 ***
 # Key use-cases
 * Users will log in to their account using Google Login and JWT (JSON web token)Token-Based Authentication.
