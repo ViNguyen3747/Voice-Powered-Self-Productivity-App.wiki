@@ -24,7 +24,8 @@ A software that allows users to set goals and track the amount of time they spen
 * Data is retrieved by users typing or speaking into the web app, then an AI voice generator will extract activity's name, category, level of priority, and time, then the web app will run through analysis of users activities and determine if users are in a good habit or not by displaying graphics/charts based on level of priority, then the app can notify or warn users about their unbalanced life or congratulate them on keeping healthy lifestyle by displaying a message.
 * Users can set timer for each of their tasks that they input, so this app will notify users when they need to stop their current activity and start a new one.
 ***
-# Architecture![](file:///C:/Users/Long%20Le/OneDrive/M%C3%A1y%20t%C3%ADnh/pic1.png)
+# Architecture
+![](file:///C:/Users/Long%20Le/OneDrive/M%C3%A1y%20t%C3%ADnh/pic1.png)
 
 ***
 ### Server
