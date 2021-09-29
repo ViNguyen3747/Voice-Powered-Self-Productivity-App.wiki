@@ -28,4 +28,4 @@ A software that allows users to set goals and track the amount of time they spen
 * Users can set a time tracker for each of the tasks that they input, so this app will base on the time spent for each activity to generate the report.
 ***
 # Architecture
-![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture)
+![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture.png)
