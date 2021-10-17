@@ -29,3 +29,9 @@ A software that allows users to set goals and track the amount of time they spen
 ***
 # Architecture
 ![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20architecture.png)
+
+***
+# UML Class diagram(s)
+
+***
+# Initial code
