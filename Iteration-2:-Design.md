@@ -26,6 +26,19 @@ A software that allows users to set goals and track the amount of time they spen
 * Users will log in to their account using Google Login and JWT (JSON web token)Token-Based Authentication.
 * Data is retrieved by users typing or speaking into the web app, then an AI voice generator will extract activity's name, category, level of priority, and time, then the web app will run through analysis of users activities and determine if users are in a good habit or not by displaying graphics/charts based on categories, then the app can notify or warn users about their unbalanced life or congratulate them on keeping a healthy lifestyle by displaying a message.
 * Users can set a time tracker for each of the tasks that they input, so this app will base on the time spent for each activity to generate the report.
+### create task
+Function: add a new task to the database 
+Description: users add a new task to the database via useMutation hook provided by @apollo-client, the data is then converted into JSON format and stored in MongoDB database.
+Inputs: The user uses a form to input new information of the new task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms
+Source: database from MongoDB
+Outputs: the useMutation hook returns an object that represent the current state of the mutation's execution, which indicates whether the mutate has been called or is currently loading.
+### update a specific task
+Function: update a single existing entity in the database
+Description: users update specific data via useMutation hook.
+Inputs: The user uses a form to update new information of the existing task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms along with the id of the task
+Source: database from MongoDB
+Outputs: the useMutation hook returns the id of the modified entity, along with the values of the fields that are changed.
+
 ***
 # Sequence Diagram
 ![Sequence Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/new%20sequenceDiagram.drawio.png)
