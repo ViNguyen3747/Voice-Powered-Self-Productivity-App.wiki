@@ -57,3 +57,4 @@ Outputs: the useMutation hook returns the id of the modified entity, along with 
 
 ***
 # Initial Code
+two main folders Client and Server are created. All the needed packages are installed for both client and server sides.
