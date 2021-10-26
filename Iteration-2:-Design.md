@@ -26,6 +26,7 @@ A software that allows users to set goals and track the amount of time they spen
 * Users will log in to their account using Google Login and JWT (JSON web token)Token-Based Authentication.
 * Data is retrieved by users typing or speaking into the web app, then an AI voice generator will extract activity's name, category, level of priority, and time, then the web app will run through analysis of users activities and determine if users are in a good habit or not by displaying graphics/charts based on categories, then the app can notify or warn users about their unbalanced life or congratulate them on keeping a healthy lifestyle by displaying a message.
 * Users can set a time tracker for each of the tasks that they input, so this app will base on the time spent for each activity to generate the report.
+# Key use-cases (updated)
 ### create task
 Function: add a new task to the database 
 Description: users add a new task to the database via useMutation hook provided by @apollo-client, the data is then converted into JSON format and stored in MongoDB database.
