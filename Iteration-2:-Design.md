@@ -14,7 +14,7 @@ A software that allows users to set goals and track the amount of time they spen
 * The app will track the time spent on activities and show how it is distributed among user's activities and hobbies.
 ***
 # UML Use Case Diagram
-![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/useCase%20(1).png)
+![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20use%20case.png)
 ***
 # UI Sketches ([Figma files](https://www.figma.com/file/hlIdzKbSGlB6K128OXEAS4/self-productivity?node-id=0%3A1))
 ![Today](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/today.png)
