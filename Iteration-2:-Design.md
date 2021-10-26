@@ -38,4 +38,8 @@ A software that allows users to set goals and track the amount of time they spen
 ![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram.png)
 
 ***
-# Initial code
+# Database
+![Database Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/database.png)
+
+***
+# Initial Code
