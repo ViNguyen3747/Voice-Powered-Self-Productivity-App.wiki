@@ -55,6 +55,10 @@ Outputs: the useMutation hook returns the id of the modified entity, along with 
 # Database
 ![Database Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/database.png)
 
+# Database (Updated)
+![Database Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/database_updated.png)
+https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/database_updated.png
+
 ***
 # Initial Code
 two main folders Client and Server are created. All the needed packages are installed for both client and server sides.
