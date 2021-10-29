@@ -53,10 +53,10 @@ Outputs: the useMutation hook returns the id of the modified entity, along with 
 
 ***
 # Database
-MongoDB
+### MongoDB
 ![mongodb database](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/mongodb.png)
 
-Graphql data model
+### Graphql data model
 ![graphql data model](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/graphql.png)
 
 ***
