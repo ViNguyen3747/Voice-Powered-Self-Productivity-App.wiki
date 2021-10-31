@@ -44,7 +44,7 @@ A software that allows users to set goals and track the amount of time they spen
 # Architecture
 ### MVC design pattern
 ![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture.drawio.png)
-### frameworks and libraries
+### frameworks and libraries (updated)
 ![Frameworks and Libraries](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture(UPDATED).png)
 
 ***
