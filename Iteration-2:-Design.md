@@ -42,9 +42,15 @@ A software that allows users to set goals and track the amount of time they spen
 
 ***
 # Architecture
-### MVC design pattern
+## MVC design pattern
 ![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture.drawio.png)
-### frameworks and libraries (updated)
+### Model (Mongoose)
+Mongoose's model define the database part. This is where we store all the data for our application
+### Controller (ExpressJS and Node.JS)
+Express and NodeJs do all the functional programming and are considered as a bridge of data communication for the Client side and the Database.
+### View (ReactJs)
+The Client side will be written in JavaScript, HTML, and CSS using ReactJS. The user interact with this layer to access all the features of our application. Since our app has Voice-Interface support, Speechly allows users to add/update data to our application via speaking along with standard input form. 
+## frameworks and libraries (updated)
 ![Frameworks and Libraries](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture(UPDATED).png)
 
 ***
