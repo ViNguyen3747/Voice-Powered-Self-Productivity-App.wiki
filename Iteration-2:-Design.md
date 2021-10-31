@@ -49,7 +49,7 @@ Outputs: the useMutation hook returns the id of the modified entity, along with 
 
 ***
 # UML Class diagram(s)
-![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram.png)
+![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram(UPDATED).png)
 
 ***
 # Database
