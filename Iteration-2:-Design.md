@@ -59,7 +59,7 @@ The Client-side will be written in JavaScript, HTML, and CSS using ReactJS. The 
 
 ***
 # Database
-### MongoDB
+### MongoDB data collections
 ![mongodb database](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/mongodb.png)
 
 ### Graphql data model
