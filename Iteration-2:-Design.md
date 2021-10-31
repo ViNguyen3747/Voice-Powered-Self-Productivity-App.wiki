@@ -67,12 +67,12 @@ two main folders Client and Server are created. All the needed packages are inst
 https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/server/app.js
 
 ### adding MongoDB support
-Defining DB Schemas: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Database/Models
-Configuring MongoDB Connection: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Database/util
+* Defining DB Schemas: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Database/Models
+* Configuring MongoDB Connection: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Database/util
 
 ### adding Apollo GraphQL configuration
-Defining the GraphQl schema (types, queries, and mutations): https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/typeDefs
-Defining the GraphQl resolvers (how to populate data for every field in the schema so that it can respond to requests for that data): https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Resolvers
+* Defining the GraphQl schema (types, queries, and mutations): https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/typeDefs
+* Defining the GraphQl resolvers (how to populate data for every field in the schema so that it can respond to requests for that data): https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/tree/master/server/Resolvers
 
 
 
