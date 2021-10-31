@@ -18,23 +18,23 @@ A software that allows users to set goals and track the amount of time they spen
 
 # Key use-cases
 ### create task
-Function: add a new task to the database 
-Description: users add a new task to the database via useMutation hook provided by @apollo-client, the data is then converted into JSON format and stored in MongoDB database.
-Inputs: The user uses a form to input new information of the new task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms
-Source: database from MongoDB
-Outputs: the useMutation hook returns an object that represent the current state of the mutation's execution, which indicates whether the mutate has been called or is currently loading.
+* Function: add a new task to the database 
+* Description: users add a new task to the database via useMutation hook provided by @apollo-client, the data is then converted into JSON format and stored in MongoDB database.
+* Inputs: The user uses a form to input new information of the new task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms
+* Source: database from MongoDB
+* Outputs: the useMutation hook returns an object that represent the current state of the mutation's execution, which indicates whether the mutate has been called or is currently loading.
 ### update a specific task
-Function: update a single existing entity in the database
-Description: users update specific data via useMutation hook.
-Inputs: The user uses a form to update new information of the existing task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms along with the id of the task
-Source: database from MongoDB
-Outputs: the useMutation hook returns the id of the modified entity, along with the values of the fields that are changed.
+* Function: update a single existing entity in the database
+* Description: users update specific data via useMutation hook.
+* Inputs: The user uses a form to update new information of the existing task. The system calls the function when the user submits the forms. the variables for the function would be all the fields of the forms along with the id of the task
+* Source: database from MongoDB
+* Outputs: the useMutation hook returns the id of the modified entity, along with the values of the fields that are changed.
 ### delete a task
-Function: delete a single existing entity in the database
-Description: users delete specific data via useMutation hook.
-Inputs: The user clicks on the bin-icon button to delete the task. The system then sends the user a popup message that they agree with deleting the task. Then the system calls the function to remove the task after the user clicks "agree".
-Source: database from MongoDB
-Outputs: the useMutation hook returns the id of the deleted entity
+* Function: delete a single existing entity in the database
+* Description: users delete specific data via useMutation hook.
+* Inputs: The user clicks on the bin-icon button to delete the task. The system then sends the user a popup message that they agree with deleting the task. Then the system calls the function to remove the task after the user clicks "agree".
+* Source: database from MongoDB
+* Outputs: the useMutation hook returns the id of the deleted entity
 
 ***
 # UI Sketches ([Figma files](https://www.figma.com/file/hlIdzKbSGlB6K128OXEAS4/self-productivity?node-id=0%3A1))
