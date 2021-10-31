@@ -37,14 +37,9 @@ A software that allows users to set goals and track the amount of time they spen
 * Outputs: the useMutation hook returns the id of the deleted entity
 
 ***
-# UI Sketches ([Figma files](https://www.figma.com/file/hlIdzKbSGlB6K128OXEAS4/self-productivity?node-id=0%3A1))
-![Today](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/today.png)
-![Upcoming](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/upcoming.png)
-![Report](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/report.png)
-
-***
 # Sequence Diagram
 ![Sequence Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/new%20sequenceDiagram.drawio.png)
+
 ***
 # Architecture
 ![Architecture diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/architecture.drawio.png)
