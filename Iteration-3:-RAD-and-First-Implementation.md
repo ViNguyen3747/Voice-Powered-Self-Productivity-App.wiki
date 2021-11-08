@@ -5,7 +5,7 @@
 * [Ombeni Nusra](https://github.com/onusra)
 
 ***
-# 1.Introduction
+## 1.Introduction
 ### i.Purpose of the system
 *
 *
