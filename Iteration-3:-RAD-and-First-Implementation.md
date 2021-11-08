@@ -27,15 +27,18 @@
 * Apollo Server: is an open-source, spec-compliant GraphQL server.
 * GraphQL: is a query language for application programming interface (APIs) and a runtime for fulfilling those queries with your existing data.
 ### v. References
-## Definition of MERN
+#### Definition of MERN, MongoDB, Express, React, Node.js
 * What is The mern stack? introduction & examples. MongoDB. (n.d.). Retrieved November 8, 2021, from
  (https://www.mongodb.com/mern-stack)
-## Definition of MongoDB
-## Definition of Express
-## Definition of React
-## Definition of Node.js
-## Definition of Apollo Server
-## Definition of GraphQL
+#### Definition of Apollo client
+* Introduction to Apollo client. Apollo GraphQL Docs. (n.d.). Retrieved November 8, 2021, from
+ (https://www.apollographql.com/docs/react/)
+#### Definition of Apollo Server
+* Introduction to Apollo Server. Apollo GraphQL Docs. (n.d.). Retrieved November 8, 2021, from
+ (https://www.apollographql.com/docs/apollo-server/)
+#### Definition of GraphQL
+* GraphQL. (n.d.). Retrieved November 8, 2021, from
+  (https://graphql.org/)
 ### vi. Overview
 * Nowadays, people are struggling with managing and balancing their daily or weekly works and routines, and that leads to the lack of self-care. With our Self-Productivity application, it will help users to balance their lives by setting up users’ goals, tracking their time spent daily and weekly. Each activity is sorted by name, category, amount of time needed, and level of priority. Significantly, the app allows users to input by either speaking or typing in. It will have an AI voice generator to extract the activity’s name, category, level of priority, and time. Our web application will drastically help people to balance their life and improve their self-care.
 ## 2. Current system
