@@ -59,10 +59,14 @@
 #### e. Implementation
 #### f. Interface
 * User Guide
-![User Guide Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/User%20Guide.png)
+![User Guide Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity- App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/User%20Guide.png)
 * Calendar
+![Calendar Diagram] (https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/calendar.png)
 * Form
+![Form Diagram] (images/User Interface/form.png)
 * TaskCards
+![TaskCards Diagram] ()
+
 #### g. Packaging
 #### h. Legal
 
