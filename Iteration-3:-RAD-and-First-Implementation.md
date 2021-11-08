@@ -64,7 +64,9 @@
 ### iv. System models
 #### a. Scenarios
 #### b. Use case model
+![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20use%20case.png)
 #### c. Object model
+![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram(UPDATED).png)
 #### d. Dynamic model
 #### e. User interface-navigational paths and screen mock-ups
 ## 4. Glossary
