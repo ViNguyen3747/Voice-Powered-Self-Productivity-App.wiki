@@ -25,8 +25,8 @@
 ### vi.Overview
 *
 *
-# 2.Current system
-# 3.Proposed system
+## 2.Current system
+## 3.Proposed system
 ### i.Overview
 ### ii.Functional requirements
 ### iii.Non functional requirements 
@@ -45,7 +45,8 @@
 #### c.Object model
 #### d.Dynamic model
 #### e.User interface-navigational paths and screen mock-ups
-# 4.Glossary
+## 4.Glossary
+***
 
 
 
