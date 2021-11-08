@@ -78,6 +78,7 @@
 ![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram(UPDATED).png)
 #### d. Dynamic model
 #### e. User interface-navigational paths and screen mock-ups
+![User Interface Path](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/User%20Interface/user%20inteface%20path.png)
 ## 4. Glossary
 * MongoDB NoSQL database, GraphQL Query and Mutation, MERN   
 ***
