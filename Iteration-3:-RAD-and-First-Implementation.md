@@ -28,10 +28,13 @@
 * GraphQL: is a query language for application programming interface (APIs) and a runtime for fulfilling those queries with your existing data.
 * jsonwebtoken: a compact URL_safe means of representing claims to be transferred between two parties
 * jwt-decode: helps decoding JWTs token which are Base64Url encoded.
+* Gulp: is used for packaging the app. It is a build tool that automates many repetitive tasks of modern web development including running a local server, minifying code, optimizing images, preprocessing CSS.
 ### v. References
 #### Definition of MERN, MongoDB, Express, React, Node.js
 * What is The mern stack? introduction & examples. MongoDB. (n.d.). Retrieved November 8, 2021, from
  (https://www.mongodb.com/mern-stack)
+#### Gulp
+* Gulp.js. gulp. (n.d.). Retrieved November 9, 2021, from https://gulpjs.com/. 
 #### Definition of Apollo client
 * Introduction to Apollo client. Apollo GraphQL Docs. (n.d.). Retrieved November 8, 2021, from
  (https://www.apollographql.com/docs/react/)
@@ -63,7 +66,7 @@ This application is designed for everyone. There will be a user guide page in th
 #### b. Reliability
 The app will have a "contact us" section that allows users to send messages to the app creators by filling out the form.
 #### c. Performance
-Mern stacks can ensure a smooth user experience by creating a frame and display it instantly. The app's performance can be tested by the Lighthouse tool.
+Mern stacks can ensure a smooth user experience by creating a frame and display it instantly. The app's performance can be tested by the Lighthouse tool. The application uses Gulp to minify code, optimize images, preprocess CSS during the build process.
 #### d. Supportability
 Apollo offers a built-in local state,  that allows the system to store the local data inside the memory cache along with the remote data. When the app first loads (runs online), the retrieved data is stored in the apollo cache. In case of bad networks/losses of internet connectivity, users would be able to interact with data that they previously fetched from the server. If the users perform an offline mutation, the system will use the update callback of useMutation to call cache.modify when it is back online.
 #### e. Implementation
@@ -79,6 +82,14 @@ The app will be deployed as a react web application. Both the server and client 
 ![TaskCards Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/taskcards.png)
 
 #### g. Packaging
+The client and server sides will be packaged using Gulp. With Gulp, we can
+* Clean the directory if exists
+* Create a directory if not exists to put all the production build
+* Build React code with react-scripts
+* Place the react code into production directory
+* Build the server code with the webpack
+* Place the server code into production directory
+* Finally, zip all the code.
 
 #### h. Legal
 All user's information including firstname,lastname, email will be stored on MongoDB Database. There will be no illegal actions relating to users' data.
