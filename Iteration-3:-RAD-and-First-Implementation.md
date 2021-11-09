@@ -81,7 +81,7 @@ The app will be deployed as a react web application. Both the server and client 
 #### g. Packaging
 
 #### h. Legal
-
+All user's information including firstname,lastname, email will be stored on MongoDB Database. There will be no illegal actions relating to users' data.
 ### iv. System models
 #### a. Scenarios
 A user signs up to the system using Google Authentication. The server receives the request and creates a token for the user using jsonwebtoken package. Later on when the user signs in with the same Google account, the front-end side receives the token from the back end then decodes the user’s token using jwt-decode. After signing in successfully, the user can add tasks, update or delete tasks via either typing or speaking to the system. They can also go to the Report page to check the percentages of time they spent on every category for today and the last 10 days. In the Today section, after checking all the tasks, the system will send users a pop-up message to congratulate them.
