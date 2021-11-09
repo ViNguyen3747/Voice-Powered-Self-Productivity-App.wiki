@@ -26,6 +26,8 @@
 * Apollo Client: is a comprehensive state management library for JavaScript that helps you to manage local and remote data with GraphQL. We can use it to fetch, cache, and modify data and it automatically updates the user interface.
 * Apollo Server: is an open-source, spec-compliant GraphQL server.
 * GraphQL: is a query language for application programming interface (APIs) and a runtime for fulfilling those queries with your existing data.
+* jsonwebtoken: a compact URL_safe means of representing claims to be transferred between two parties
+* jwt-decode: helps decoding JWTs token which are Base64Url encoded.
 ### v. References
 #### Definition of MERN, MongoDB, Express, React, Node.js
 * What is The mern stack? introduction & examples. MongoDB. (n.d.). Retrieved November 8, 2021, from
@@ -92,12 +94,9 @@ A user signs up to the system using Google Authentication. The server receives t
 #### e. User interface-navigational paths and screen mock-ups
 ![User Interface Path](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/User%20Interface/user%20inteface%20path.png)
 ## 4. Glossary
-* MongoDB NoSQL database 
 * MERN: MongoDB, ExpressJS, React, NodeJS
-* jsonwebtoken: a compact URL_safe means of representing claims to be transferred between two parties
-* jwt-decode: helps decoding JWTs token which are Base64Url encoded.
 * Apollo: a framework for storing and fetching data
-* GraphQ: an API query language
+* GraphQL: an API query language
 * GraphQL Query: retrieving data
 * GrahQL Mutation: Updating data
 
