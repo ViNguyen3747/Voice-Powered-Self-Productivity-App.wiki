@@ -39,6 +39,10 @@
 #### Definition of GraphQL
 * GraphQL. (n.d.). Retrieved November 8, 2021, from
  (https://graphql.org/)
+#### Definition of JWT (JSonWebToken)
+* auth0.com. (n.d.). Jwt.io. JSON Web Tokens. Retrieved November 9, 2021, from https://jwt.io/. 
+#### Definition of jwt-decode
+* JWT-decode. npm. (n.d.). Retrieved November 9, 2021, from https://www.npmjs.com/package/jwt-decode. 
 ### vi. Overview
 * Nowadays, people are struggling with managing and balancing their daily or weekly works and routines, and that leads to the lack of self-care. With our Self-Productivity application, it will help users to balance their lives by setting up users’ goals, tracking their time spent daily and weekly. Each activity is sorted by name, category, amount of time needed, and level of priority. Significantly, the app allows users to input by either speaking or typing in. It will have an AI voice generator to extract the activity’s name, category, level of priority, and time. Our web application will drastically help people to balance their life and improve their self-care.
 ## 2. Current system
@@ -53,10 +57,15 @@
 * The system will calculate the percentage of time spent on each category and display the report for the day (pie chart) and for the last 10 days (column chart).
 ### iii. Non functional requirements 
 #### a. Usability
+This application is designed for everyone. There will be a user guide page in the web app to guide the user on how to identify the task categories and interact with the application through voice interface.
 #### b. Reliability
+The app will have a "contact us" section that allows users to send messages to the app creators by filling out the form.
 #### c. Performance
+Mern stacks can ensure a smooth user experience by creating a frame and display it instantly. The app's performance can be tested by the Lighthouse tool.
 #### d. Supportability
+Apollo offers a built-in local state,  that allows the system to store the local data inside the memory cache along with the remote data. When the app first loads (runs online), the retrieved data is stored in the apollo cache. In case of bad networks/losses of internet connectivity, users would be able to interact with data that they previously fetched from the server. If the users perform an offline mutation, the system will use the update callback of useMutation to call cache.modify when it is back online.
 #### e. Implementation
+The app will be deployed as a react web application. Both the server and client sides will be hosted on Heroku.
 #### f. Interface
 * User Guide
 ![User Guide Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/User%20Guide.png)
@@ -68,10 +77,12 @@
 ![TaskCards Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/taskcards.png)
 
 #### g. Packaging
+
 #### h. Legal
 
 ### iv. System models
 #### a. Scenarios
+A user signs up to the system using Google Authentication. The server receives the request and creates a token for the user using jsonwebtoken package. Later on when the user signs in with the same Google account, the front-end side receives the token from the back end then decodes the user’s token using jwt-decode. After signing in successfully, the user can add tasks, update or delete tasks via either typing or speaking to the system. They can also go to the Report page to check the percentages of time they spent on every category for today and the last 10 days. In the Today section, after checking all the tasks, the system will send users a pop-up message to congratulate them.
 #### b. Use case model
 ![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20use%20case.png)
 #### c. Object model
@@ -81,7 +92,15 @@
 #### e. User interface-navigational paths and screen mock-ups
 ![User Interface Path](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/User%20Interface/user%20inteface%20path.png)
 ## 4. Glossary
-* MongoDB NoSQL database, GraphQL Query and Mutation, MERN   
+* MongoDB NoSQL database 
+* MERN: MongoDB, ExpressJS, React, NodeJS
+* jsonwebtoken: a compact URL_safe means of representing claims to be transferred between two parties
+* jwt-decode: helps decoding JWTs token which are Base64Url encoded.
+* Apollo: a framework for storing and fetching data
+* GraphQ: an API query language
+* GraphQL Query: retrieving data
+* GrahQL Mutation: Updating data
+
 ***
 
 
