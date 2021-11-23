@@ -47,23 +47,31 @@
 ### v. Overview
 * Nowadays, people are struggling with managing and balancing their daily or weekly works and routines, leading to a lack of self-care. Our Self-Productivity application will help users balance their lives by setting up users' goals and tracking their time spent daily and weekly. Each activity is sorted by name, category, amount of time needed, and level of priority. Significantly, the app allows users to input by either speaking or typing in. It will have an AI voice generator to extract the activity's name, category, level of priority, and time. Our web application will drastically help people to balance their life and improve their self-care.
 ## 2. **Current software architecture**
-* Nowadays, multiple applications are designed like a to-do list that helps people keep track of their works, hobbies, self-care, etc. But with our Self-Productivity App, we will use a voice interface from Speechly that users can speak into the app and automatically sort users' activities.
+* 
+*
 ## 3. Proposed software architecture
 ### i. Overview
 * The Web Application will allow users to keep track of their self-care activities in terms of the amount of time they spend on each self-care aspect weekly and daily. 
 ### ii. Subsystem decomposition
-
+* 
+*
 ### iii. Hardware/software mapping
-
+* 
+*
 ### iv. Persistent data management
-
+* 
+*
 ### v. Access control and security
-
+* 
+*
 ### vi. Global software control
-
+* 
+*
 ### vii. Boundary conditions
-
+* 
+*
 ## 4. Subsystem services
-
+* 
+*
 
 ***
