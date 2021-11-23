@@ -69,10 +69,10 @@
 * User Model Configuration: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/server/src/Database/Models/User.js
 ### v. Access control and security
 * Access Control: 
-* Only developer can have access to users collection on MongoDB
-* Users when logging in can only have access to Task Collection owned by them. 
+> Only developer can have access to users collection on MongoDB
+> Users when logging in can only have access to Task Collection owned by them. 
 * Security:
-* System implements hashing password algorithm and Json Web Token for user authentication
+> System implements hashing password algorithm and Json Web Token for user authentication
 
 ### vi. Global software control
 * When users register to the web, the server will create an ID for the users. When they login the page, the database will be changed based on the user's ID. 
