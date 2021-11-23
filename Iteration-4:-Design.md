@@ -6,7 +6,7 @@
 
 ***
 # System Design Document (SDD)
-## 1. Introduction
+## 1. **Introduction**
 ### i. Purpose of the system
 * In our society nowadays, people are expected to work long hours and pass on vacation days. People believe that they must always be productive to be successful. This means that they will not take care of themselves. But by taking some time out to engage in self-care, you may relieve some pressures every day after a long day at work. We create a Self-Productivity App to allow people or users to set their goals, track time spent on each activity daily and weekly to see how much time they spend on each self-care aspect.
 
@@ -47,7 +47,7 @@
 * JWT-decode. npm. (n.d.). Retrieved November 9, 2021, from https://www.npmjs.com/package/jwt-decode. 
 ### v. Overview
 * Nowadays, people are struggling with managing and balancing their daily or weekly works and routines, leading to a lack of self-care. Our Self-Productivity application will help users balance their lives by setting up users' goals and tracking their time spent daily and weekly. Each activity is sorted by name, category, amount of time needed, and level of priority. Significantly, the app allows users to input by either speaking or typing in. It will have an AI voice generator to extract the activity's name, category, level of priority, and time. Our web application will drastically help people to balance their life and improve their self-care.
-## 2. Current system
+## 2. **Current software architecture**
 * Nowadays, multiple applications are designed like a to-do list that helps people keep track of their works, hobbies, self-care, etc. But with our Self-Productivity App, we will use a voice interface from Speechly that users can speak into the app and automatically sort users' activities.
 ## 3. Proposed system
 ### i. Overview
