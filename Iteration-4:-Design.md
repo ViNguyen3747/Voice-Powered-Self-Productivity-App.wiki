@@ -62,8 +62,7 @@
 * 
 *
 ### iii. Hardware/software mapping
-* 
-*
+![Hardware Software mapping](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/hardwaresoftware%20mapping.png)
 ### iv. Persistent data management
 * 
 *
