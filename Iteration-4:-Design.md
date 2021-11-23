@@ -11,7 +11,13 @@
 * In our society nowadays, people are expected to work long hours and pass on vacation days. People believe that they must always be productive to be successful. This means that they will not take care of themselves. But by taking some time out to engage in self-care, you may relieve some pressures every day after a long day at work. We create a Self-Productivity App to allow people or users to set their goals, track time spent on each activity daily and weekly to see how much time they spend on each self-care aspect.
 
 ### ii. Design goals
-
+* Our interface is colorful, very easy to use and understand, we hope that Self Productivity web app will be easy to reach to every range of ages of users.
+* Our web page should load fast
+* The push to talk button of the web page should react and input the user's component immediately after they use the button.
+* A user shall be able to input their information and component by typing in to the web application 
+* A user should be able to receive notification about their performance weekly and daily 
+* A user should be able to login or register  to their own account and save their goals 
+* The web application should analyze the user's data that they input each day or week and display it on a chart in the Report page.
 
 ### iii. Definitions, acronyms, and abbreviations
 * MERN: the MERN stack stands for MongoDB, Express.js, React.js, and Node.js.
@@ -47,8 +53,8 @@
 ### v. Overview
 * Nowadays, people are struggling with managing and balancing their daily or weekly works and routines, leading to a lack of self-care. Our Self-Productivity application will help users balance their lives by setting up users' goals and tracking their time spent daily and weekly. Each activity is sorted by name, category, amount of time needed, and level of priority. Significantly, the app allows users to input by either speaking or typing in. It will have an AI voice generator to extract the activity's name, category, level of priority, and time. Our web application will drastically help people to balance their life and improve their self-care.
 ## 2. **Current software architecture**
-* 
-*
+* Currently, we have built the frontend for our Self Productivity web application. All the links to User Guide, Sign In, Sign Up, Today, Upcoming, and Report have worked. All the pages are already fully functional. Users can start to sign up, sign in and input data into the web app. Finally, in our frontend we need to finish the Report page, add voice interface of Speechly. In our server we need to add Google Authentication. 
+
 ## 3. Proposed software architecture
 ### i. Overview
 * The Web Application will allow users to keep track of their self-care activities in terms of the amount of time they spend on each self-care aspect weekly and daily. 
@@ -62,14 +68,20 @@
 * 
 *
 ### v. Access control and security
-* 
-*
+* Access Control: 
+** Only developer can have access to users collection on MongoDB
+** Users when logging in can only have access to Task Collection owned by them. 
+* Security:
+** System implements hashing password algorithm and Json Web Token for user authentication
+
 ### vi. Global software control
-* 
-*
+* When users register to the web, the server will create an ID for the users. When they login the page, the database will be changed based on the user's ID. 
+* The Task collection of MongoDB has a field named “owner” which holds the owner ID. In the Apollo server configuration of the server side, we implemented a context which uses authentication middleware to verify the user's ID. Whenever users make change on the database, it will be reflected synchronously in MongoDB 
+
 ### vii. Boundary conditions
-* 
-*
+* Authentication: On the server side, we use the YUP package to validate registration/signup form form. When the user fails to meet the validation of each form, the system will notify the user. When users use email and password to sign in to the system, the server will decode the user token and compare it on the server side with a user token that they got from the database. If the token does not match, the system will notify them and the user cannot login. 
+
+* Task form: When the user has not signed in to  the system, the system will notify them to sign in whenever the user tries to add a new task. When the user adds a new Task, if they missed any field in the Task form, the system will notify them and does not allow them to add any field until they fill all the fields in the Task form.
 ## 4. Subsystem services
 * 
 *
