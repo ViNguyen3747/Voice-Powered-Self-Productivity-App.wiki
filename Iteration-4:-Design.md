@@ -11,8 +11,7 @@
 * In our society nowadays, people are expected to work long hours and pass on vacation days. People believe that they must always be productive to be successful. This means that they will not take care of themselves. But by taking some time out to engage in self-care, you may relieve some pressures every day after a long day at work. We create a Self-Productivity App to allow people or users to set their goals, track time spent on each activity daily and weekly to see how much time they spend on each self-care aspect.
 
 ### ii. Design goals
-* This web application brings awareness for people who are struggling with managing their time
-* This app retrieves data from the database based on user's tokens when they sign into the application  
+
 
 ### iii. Definitions, acronyms, and abbreviations
 * MERN: the MERN stack stands for MongoDB, Express.js, React.js, and Node.js.
