@@ -68,10 +68,9 @@
 * 
 *
 ### v. Access control and security
-* Access Control: 
+Access Control: 
 * Only developer can have access to users collection on MongoDB
-* Users when logging in can only have access to Task Collection owned by them. 
-* Security:
+* Users when logging in can only have access to Task Collection owned by them. Security:
 * System implements hashing password algorithm and Json Web Token for user authentication
 
 ### vi. Global software control
