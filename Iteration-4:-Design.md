@@ -73,5 +73,11 @@
 ## 4. Subsystem services
 * 
 *
+#. Glossary
+* MERN: MongoDB, ExpressJS, React, NodeJS
+* Apollo: a framework for storing and fetching data
+* GraphQL: an API query language
+* GraphQL Query: retrieving data
+* GrahQL Mutation: Updating data
 
 ***
