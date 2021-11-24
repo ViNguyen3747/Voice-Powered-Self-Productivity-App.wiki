@@ -59,8 +59,7 @@
 ### i. Overview
 * The Web Application will allow users to keep track of their self-care activities in terms of the amount of time they spend on each self-care aspect weekly and daily. 
 ### ii. Subsystem decomposition
-* 
-*
+![Subsystem Decomposition](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/subsystem.png)
 ### iii. Hardware/software mapping
 ![Hardware Software mapping](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/hardwaresoftware%20mapping.png)
 ### iv. Persistent data management
