@@ -92,5 +92,5 @@
 ## 5. Appendix. Project Plan
 ![timeline](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/timeline.png)
 ## 6. Reference
-
+[SDD explanation](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html)
 ***
