@@ -82,8 +82,7 @@
 
 * Task form: When the user has not signed in to  the system, the system will notify them to sign in whenever the user tries to add a new task. When the user adds a new Task, if they missed any field in the Task form, the system will notify them and does not allow them to add any field until they fill all the fields in the Task form.
 ## 4. Subsystem services
-* 
-*
+![Subsystem Services](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/subsystemservice.png)
 ### Glossary
 * MERN: MongoDB, ExpressJS, React, NodeJS
 * Apollo: a framework for storing and fetching data
