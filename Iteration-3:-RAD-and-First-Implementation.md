@@ -99,7 +99,7 @@ All users' information, including first name, last name, email, will be stored o
 #### a. Scenarios
 A user signs up to the system using Google Authentication. The server receives the request and creates a token for the user using JSON web token package. Later on, when the user signs in with the same Google account, the front-end side receives the token from the back end then decodes the user's token using jwt-decode. After signing in successfully, the user can add tasks and update or delete tasks via typing or speaking to the system. They can also go to the Report page to check the percentages of time they spent on every category for today and the last 10 days. After checking the finishing status of all the tasks in the Today section, the system will send users a pop-up message to congratulate them.
 #### b. Use case model
-![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20use%20case.png)
+![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/final/update%20user%20case.jpg)
 #### c. Object model
 ![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/final/class%20diagram.jpeg)
 #### d. Dynamic model
