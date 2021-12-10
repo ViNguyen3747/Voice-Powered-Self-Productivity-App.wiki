@@ -62,15 +62,17 @@
 * The system will allow voice interface to route between pages.
 ### iii. Non-functional requirements 
 #### a. Usability
-This application is designed for everyone. There will be a user guide page in the web app to guide the user on identifying the task categories and interacting with the application through a voice interface.
+* This application is designed for everyone. There will be a user guide page in the web app to guide the user on identifying the task categories and interacting with the application through a voice interface.
 #### b. Reliability
-The app will have a "contact us" section that allows users to send messages to the app creators by filling out the form.
+* The app will have a "contact us" section that allows users to send messages to the app creators by filling out the form.
 #### c. Performance
-Mern stacks can ensure a smooth user experience by creating a frame and displaying it instantly. The app's performance can be tested by the Lighthouse tool. The application uses Gulp to minify code, optimize images, preprocess CSS during the build process.
+* MERN stacks can ensure a smooth user experience by creating a frame and displaying it instantly. The app's performance can be tested by the Lighthouse tool. The application uses Gulp to minify code, optimize images, preprocess CSS during the build process.
+* The response time when deploy the app will be fast around 3 seconds.
+* The response time when user input data by typing or using voice command will be fast around 3 seconds.
 #### d. Supportability
-Apollo offers a built-in local state that allows the system to store the local data inside the memory cache and the remote data. When the app first loads (runs online), the retrieved data is stored in the apollo cache. In case of bad networks/losses of internet connectivity, users would interact with data they previously fetched from the server. If the users perform an offline mutation, the system will use the update callback of useMutation to call cache.modify when it is back online.
+* Apollo offers a built-in local state that allows the system to store the local data inside the memory cache and the remote data. When the app first loads (runs online), the retrieved data is stored in the apollo cache. In case of bad networks/losses of internet connectivity, users would interact with data they previously fetched from the server. If the users perform an offline mutation, the system will use the update callback of useMutation to call cache.modify when it is back online.
 #### e. Implementation
-The app will be deployed as a react web application. Both the server and client sides will be hosted on Heroku.
+* The app will be deployed as a react web application. Both the server and client sides will be hosted on Heroku.
 #### f. Interface
 * User Guide
 ![User Guide Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/a26e3cbd17ce0ecfa11f9e68ae20a5b3bc68bf04/images/User%20Interface/User%20Guide.png)
