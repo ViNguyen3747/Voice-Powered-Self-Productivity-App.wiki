@@ -101,7 +101,7 @@ A user signs up to the system using Google Authentication. The server receives t
 #### b. Use case model
 ![Use Case Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/updated%20use%20case.png)
 #### c. Object model
-![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/classDiagram(UPDATED).png)
+![UML Class Diagram](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/final/class%20diagram.jpeg)
 #### d. Dynamic model
 ![Dynamic Model](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/dynamic%20model.png)
 #### e. User interface-navigational paths and screen mock-ups
