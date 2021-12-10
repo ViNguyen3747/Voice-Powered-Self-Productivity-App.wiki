@@ -57,9 +57,9 @@
 * The Web Application will allow users to keep track of their self-care activities in terms of the amount of time they spend on each self-care aspect weekly and daily. 
 ### ii. Functional requirements
 * The system will allow users to sign in, query, and mutate their data. Then all the changes will be sent back to the MongoDB database
-* The system will allow users to set a timer for each activity.
 * The system will allow a voice interface for inputting/updating data along with standard forms.
-* The system will calculate the percentage of time spent on each category and display the report for the day (pie chart) and the last 10 days (column chart).
+* The system will calculate the percentage of time spent on each category and display the report for the day (pie chart) and the last 7 days (column chart).
+* The system will allow voice interface to route between pages.
 ### iii. Non-functional requirements 
 #### a. Usability
 This application is designed for everyone. There will be a user guide page in the web app to guide the user on identifying the task categories and interacting with the application through a voice interface.
