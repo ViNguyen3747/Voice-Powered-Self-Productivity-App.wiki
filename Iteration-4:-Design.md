@@ -63,7 +63,7 @@
 ### iii. Hardware/software mapping
 ![Hardware Software mapping](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/hardwaresoftware%20mapping.png)
 ### iv. Persistent data management
-![Data Management](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/hardware/data%20management.png)
+![Data Management](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/final/update%20Data%20management.drawio.png)
 * Task Model Configuration: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/server/src/Database/Models/Task.js
 * User Model Configuration: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/server/src/Database/Models/User.js
 ### v. Access control and security
