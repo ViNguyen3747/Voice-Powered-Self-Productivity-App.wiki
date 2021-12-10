@@ -1,11 +1,10 @@
 # Voice-Powered-Self-Productivity
 
 
-## Team members
+## User Manual 
+
+* This is the login Screen: 
+
+![login](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/images/final/Login%201st.drawio.png)
 
 
-***
-
-* [Thi Kieu Vi Nguyen](https://github.com/ViNguyen3747)
-* [Long Le](https://github.com/longle38)
-* [Ombeni Nusra](https://github.com/onusra)
