@@ -18,8 +18,6 @@
 * Success criteria #2: The system successfully pulls data from MongoDB and correctly updates the data into the database.
 * Success criteria #3: When users do not sign in, the system will automatically display mock data from MongoDB.
 ### iv. Definitions, acronyms, and abbreviations
-* MERN: the MERN stack stands for MongoDB, Express.js, React.js, and Node.js.
-* MongoDB: an open-source database
 * Express: a web application framework for Node.js
 * React: a client-side JavaScript framework
 * Node.js: a JavaScript runtime environment that executes JavaScript code outside of a browser
