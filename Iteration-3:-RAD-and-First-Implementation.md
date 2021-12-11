@@ -14,11 +14,11 @@
 * This web application brings awareness for people who are struggling with managing their time
 * This app retrieves data from the database based on user's tokens when they sign into the application  
 ### iii. Objectives and success criteria of the project
-* Success criteria #1: System correctly retrieves data of different users via their JSON web token
-* Success criteria #2: The system successfully pulls data from MongoDB and correctly updates the data into the database.
-* Success criteria #3: When users do not sign in, the system will automatically display mock data from MongoDB.
+* Success criteria #1: Users correctly retrieve their data via their JSON web token
+* Success criteria #2: Users successfully make changes on data and see the correct updated data in the user interface.
+* Success criteria #3: Users cannot make changes on mock data because they haven't signed in/up.
 * Success criteria #4: Users will be able to manage their time, they can be more productive.
-* Success criteria #5: Users will be able to use voice command to add task.  
+* Success criteria #5: Users will be able to use voice commands to add/update tasks, switch between routes (pages).  
 ### iv. Definitions, acronyms, and abbreviations
 * Express: a web application framework for Node.js
 * React: a client-side JavaScript framework
