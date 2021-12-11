@@ -23,6 +23,6 @@
 * Go to the <> Code section to copy the link and use the command git clone in the terminal of your IDE.
 * After downloaded the code, use the command npm i, and npm install to install all the packages.
 * There are some packages that you have to install manually by typing npm install "Package name"
-* After install all the packages, you have to cd Voice-Powered-Self-Productivity-App to get into the folder, then cd client to get to the client and cd server to get into the server (cd .. is for go back a folder)
-* You have to deploy the server first by cd server then npm run dev.
+* After install all the packages, you have to cd Voice-Powered-Self-Productivity-App to get into the folder.
+* You have to deploy the server first by cd server then npm run dev (tip :cd .. is for go back a folder).
 * After that cd client and npm start to deploy the client side and the whole app should pop up after few seconds.
