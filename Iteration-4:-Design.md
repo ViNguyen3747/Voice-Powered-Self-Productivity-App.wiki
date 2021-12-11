@@ -68,8 +68,8 @@
 * User Model Configuration: https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/blob/master/server/src/Database/Models/User.js
 ### v. Access control and security
 * Access Control: 
-* > Only developer can have access to users collection on MongoDB
-* > Users when logging in can only have access to Task Collection owned by them. 
+* > Admin users can have access to users collection and tasks collections and mutate data on MongoDB
+* > Regulars Users when logging in can only have access to Task Collection owned by them. Without being authorized, users can only see mock data and will not be able to make changes to the mock data.
 * Security:
 > System implements hashing password algorithm and Json Web Token for user authentication
 
