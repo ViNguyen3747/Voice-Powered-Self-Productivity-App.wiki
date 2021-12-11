@@ -15,7 +15,7 @@ A Self-Productivity App to allow people or users to set their goals, track time 
 
 ## [RAD](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/wiki/Iteration-3:-RAD-and-First-Implementation)
 
-## [RDD](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/wiki/Iteration-4:-Design)
+## [SDD](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/wiki/Iteration-4:-Design)
 
 ## [Installation](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/wiki/Installation)
 
