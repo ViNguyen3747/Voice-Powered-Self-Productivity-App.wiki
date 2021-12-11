@@ -20,7 +20,7 @@
 *
 ## Installation Instruction
 * Start off by downloading Visual Studio (or any IDE works for JavaScript), Node.JS, Git, and Git Hub (make sure to get the latest version).
-* Go to the <> Code section to copy the link and use the command git clone in the terminal of your IDE.
+* Go to the <> Code section to copy the link and use the command git clone then paste the link that you copy earlier next to it in the terminal of your IDE.
 * After downloaded the code, use the command npm i, and npm install to install all the packages.
 * There are some packages that you have to install manually by typing npm install "Package name"
 * After install all the packages, you have to cd Voice-Powered-Self-Productivity-App to get into the folder.
